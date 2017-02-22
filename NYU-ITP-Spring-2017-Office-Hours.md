@@ -14,4 +14,4 @@ She is at ITP on Thursdays. The next office hours is Thursday, February 23. Sign
 
 12:30 PM - 1:00 PM:
 
-1:00 PM - 1:30 PM:
+1:00 PM - 1:30 PM: Mathura MG

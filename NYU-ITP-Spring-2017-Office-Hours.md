@@ -12,6 +12,6 @@ She is at ITP on Thursdays. The next office hours is Thursday, March 2. Sign up 
 
 12:00 PM - 12:30 PM:
 
-12:30 PM - 1:00 PM:
+12:30 PM - 1:00 PM: rebecca leopold
 
 1:00 PM - 1:30 PM:

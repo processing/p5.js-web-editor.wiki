@@ -6,10 +6,10 @@ Cassie, the lead developer of the p5.js web editor, has office hours! She can he
 
 She is at ITP on Thursdays. The next office hours is Thursday, March 9. Sign up here.
 
-2:30PM - 3:00PM:
-
 3:00PM - 3:30PM:
 
 3:30PM - 4:00PM:
 
 4:00PM - 4:30PM:
+
+4:30PM - 5:00PM:

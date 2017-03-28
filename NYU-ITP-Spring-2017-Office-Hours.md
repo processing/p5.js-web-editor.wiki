@@ -12,5 +12,3 @@ She is at ITP on Thursdays. The next office hours is Thursday, March 30. Sign up
 4:00PM - 4:30PM:
 
 4:30PM - 5:00PM:
-
-5:00PM - 5:30PM:

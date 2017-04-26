@@ -10,6 +10,6 @@ She is at ITP on Thursdays. The next office hours is Thursday, April 26. Sign up
 
 3:30PM - 4:00PM:
 
-4:00PM - 4:30PM: 
+4:00PM - 4:30PM: Stephanie
 
 4:30PM - 5:00PM:

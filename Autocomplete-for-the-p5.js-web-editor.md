@@ -1,4 +1,4 @@
-Implementing autocomplete in the p5.js web editor was a 2017 Google Summer of Code project. This wiki page outlines the progress made as of August 2017 (via @kaganjd). 
+Implementing autocomplete in the p5.js web editor was a 2017 Google Summer of Code project. This wiki page outlines the progress made as of August 2017 (via [@kaganjd](https://github.com/kaganjd)). 
 
 ## Background
 Here's an excerpt of the GSOC proposal: 

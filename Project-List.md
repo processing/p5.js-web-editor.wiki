@@ -14,7 +14,7 @@ Currently the framework exists for adding tests, using [Enzyme](https://airbnb.i
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-## + Internationalization
+## + Internationalization and Localization 
 Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
 * Expected Outcomes: Integration of a React internationalization library, and addition of one translation
 * Skills Required: JavaScript, HTML, React, Github
@@ -23,10 +23,11 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 
 ## + Mobile/Responsive Design Implementation
 Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1e50e0632c3) for mobile/responsive views that have not yet been implemented. This project would consist of implementing a subset of these views.
+* Should the focus be on sharing, editing, or both?
+* What does a simplified version of the editor look like that works on mobile?
+* What are iterative steps to get here?
+* Offline mode could help with this.
 * Expected Outcomes: Improved functionality of web editor on tablets and phones
-* Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
-* Difficulty: intermediate
 
 ## + Asset Uploading Improvements
 The web editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
@@ -39,19 +40,72 @@ The web editor supports the usage of images, videos, and other assets. There are
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-## Search in Sketch List
+## + Search in Sketch List
 Captured as [p5.js-web-editor#231](https://github.com/processing/p5.js-web-editor/issues/231), the ability to search though a list of sketches via a text input.
 * Expected Outcomes: An implemented sketch search feature.
 * Skills Required: JavaScript, HTML, React, CSS, Github
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: easy
 
-## Library Management
+## + Library Management
 One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
 * Expected Outcomes: A UI for managing library dependencies
 * Skills Required: JavaScript, HTML, React, CSS, Github
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: advanced
+
+## + Development Contribution Improvements
+* Design principles document, as reference [p5.js design principles](https://github.com/processing/p5.js/edit/master/developer_docs/design_principles.md)
+* Issue label management, and an actual system
+* Developer/Designer Outreach
+* File Structure Documentation
+* How to prioritize and brainstorm features?
+
+## + Interface
+* Design principles document/system for adding
+
+## + Accessibility
+* Reviewing current state of app for keyboard users
+* Reviewing functionality with p5.accessibility library
+* Color contrast review (there are some open issues)
+
+## + Offline Mode
+Use p5.js Web Editor offline.
+* Uses service worker/Offline Web Applications API
+* Uses localstorage via localforeage.
+* Explore Chrome Extension or Mozilla Add-ons
+
+## + Electron Mode
+A downloadable version of the Web Editor that works with a local file system.
+* Does this allow for physical computing/serial port interaction?
+
+## Custom Instances
+* There currently exists a small guide to deploying to Heroku.
+* Improving this documentation.
+* Improving the deployment workflow.
+* Could there even be a front-end only version? It would have to be with reduced functionality, you can't send emails. Can you authenticate? Can you store sessions in Firebase? What does this look like?!
+
+## Asset Library
+* Share assets among a user's sketches
+* Interface for choosing an asset from a group of defaults
+* Recording your own sounds?
+
+## API
+* This is in progress, documented in a [milestone](https://github.com/processing/p5.js-web-editor/milestone/7).
+
+## Collections
+* This is in progress, documented in a [milestone](https://github.com/processing/p5.js-web-editor/milestone/7).
+
+## Autocomplete
+* How to make this work in Codemirror? See [Jen Kagan's previous work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor).
+
+## Integrated Reference
+* Reference that doesn't require going to the p5.js website. This could be autocomplete, or it could be within the editor in a different way. 
+
+## Export to Application
+* Export as an electron app or web view. Useful for
+  * An installation
+  * Running a sketch locally without needed to start a web server
 
 ## + Other Ideas
 - code refactoring and clean up

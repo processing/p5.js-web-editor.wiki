@@ -53,6 +53,13 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 * Skills Required: JavaScript, HTML, React, CSS, Github
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: advanced
+* Tasks
+    * What does it look like in the sidebar? Are p5 files under "Sketch Files" or in a "Resources" section?
+    * What does the modal overlay look like to add a library?
+    * Filter/Search? List of p5 libraries + (Tone.js and ml5.js) above adding a separate library
+        * are their other libraries people use with p5 often?
+    * Should we edit the HTML file? If so, how? 
+        * how do we tell the user that the web editor is programmatically changing their file?
 
 ## + Development Contribution Improvements
 * Design principles document, as reference [p5.js design principles](https://github.com/processing/p5.js/edit/master/developer_docs/design_principles.md)

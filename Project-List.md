@@ -108,7 +108,7 @@ A downloadable version of the Web Editor that works with a local file system.
   * An installation
   * Running a sketch locally without needed to start a web server
 
-## + Other Ideas
-- code refactoring and clean up
-- public/private sketches
-- implementing design changes
+## Code Refactoring Ideas
+* Break apart large components
+* Figure out what should be in Redux and what should not be in Redux
+* Fix deeply nested callbacks in server-side controllers.

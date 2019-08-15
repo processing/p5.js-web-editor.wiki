@@ -112,3 +112,6 @@ A downloadable version of the Web Editor that works with a local file system.
 * Break apart large components
 * Figure out what should be in Redux and what should not be in Redux
 * Fix deeply nested callbacks in server-side controllers.
+
+## Rearrange files within Sidebar
+* Be able to move files within folders

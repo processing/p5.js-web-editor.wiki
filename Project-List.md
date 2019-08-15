@@ -98,6 +98,7 @@ A downloadable version of the Web Editor that works with a local file system.
 
 ## Autocomplete
 * How to make this work in Codemirror? See [Jen Kagan's previous work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor).
+* This should be a preference item that users can turn off if they choose. 
 
 ## Integrated Reference
 * Reference that doesn't require going to the p5.js website. This could be autocomplete, or it could be within the editor in a different way. 

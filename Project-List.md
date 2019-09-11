@@ -119,3 +119,9 @@ A downloadable version of the Web Editor that works with a local file system.
 * Be able to move files within folders
 
 ## Sketch and Collection Thumbnails
+* create pictures from canvas
+* how to keep down hosting costs?
+
+## Searching Global Users, or maybe creating groups
+* some way to search users across the application
+* or maybe know about a group of users, say within a class? but also, don't want to recreate a learning management system

@@ -80,7 +80,7 @@ A downloadable version of the Web Editor that works with a local file system.
 * Does this allow for physical computing/serial port interaction?
 
 ## Custom Instances
-* Similar to hosting your own instance of Discord or Mastodon. 
+* Similar to hosting your own instance of Discourse or Mastodon. 
 * There currently exists a small guide to deploying to Heroku.
 * Making this process easier - there's currently a one button to deploy with Heroku.
 * Improving this documentation.

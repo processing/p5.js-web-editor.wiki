@@ -40,13 +40,6 @@ The web editor supports the usage of images, videos, and other assets. There are
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-## + Search in Sketch List
-Captured as [p5.js-web-editor#231](https://github.com/processing/p5.js-web-editor/issues/231), the ability to search though a list of sketches via a text input.
-* Expected Outcomes: An implemented sketch search feature.
-* Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
-* Difficulty: easy
-
 ## + Library Management
 One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
 * Expected Outcomes: A UI for managing library dependencies
@@ -87,7 +80,9 @@ A downloadable version of the Web Editor that works with a local file system.
 * Does this allow for physical computing/serial port interaction?
 
 ## Custom Instances
+* Similar to hosting your own instance of Discord or Mastodon. 
 * There currently exists a small guide to deploying to Heroku.
+* Making this process easier - there's currently a one button to deploy with Heroku.
 * Improving this documentation.
 * Improving the deployment workflow.
 * Could there even be a front-end only version? It would have to be with reduced functionality, you can't send emails. Can you authenticate? Can you store sessions in Firebase? What does this look like?!

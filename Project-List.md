@@ -117,3 +117,5 @@ A downloadable version of the Web Editor that works with a local file system.
 
 ## Rearrange files within Sidebar
 * Be able to move files within folders
+
+## Sketch and Collection Thumbnails

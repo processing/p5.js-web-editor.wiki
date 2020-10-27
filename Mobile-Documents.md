@@ -1,4 +1,5 @@
 - [Project Wrapup](https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/ghalestrilo_gsoc_2020.md)
+- [Mobile Research](https://docs.google.com/document/d/1T2VXNsSFNMkt3WleqiBmEVcP4DciGWIo8TyCu3dSlAI/edit?usp=sharing)
 - Figma Docs
   - [Mobile Editor - First Iteration](https://www.figma.com/file/No91Hs7WGPRQPFScIjXpRP/GSoC-P5-Mobile-Editor?node-id=0%3A1)
   - [Mobile Editor - Second Iteration](https://www.figma.com/file/4SoaiwasoL3fDlyzfS2JIQ/Second-Iteration)

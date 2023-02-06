@@ -4,21 +4,21 @@
 Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
 * Expected Outcomes: a public/private switch for all sketches
 * Skills Required: JavaScript, HTML, CSS, Github
-* Possible Mentors: Cassie Tarakajian
+* Possible Mentors: Rachel Lim
 * Difficulty: Easy
 
 ## + Adding Test Coverage
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
 * Expected Outcomes: Testing files added to web editor repository
 * Skills Required: JavaScript, HTML, CSS, Github
-* Possible Mentors: Cassie Tarakajian
+* Possible Mentors: Rachel Lim
 * Difficulty: intermediate
 
 ## + Internationalization and Localization 
 Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
 * Expected Outcomes: Integration of a React internationalization library, and addition of one translation
 * Skills Required: JavaScript, HTML, React, Github
-* Possible Mentors: Cassie Tarakajian
+* Possible Mentors: Rachel Lim
 * Difficulty: intermediate
 
 ## + Mobile/Responsive Design Implementation
@@ -37,14 +37,14 @@ The web editor supports the usage of images, videos, and other assets. There are
 * bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403), [p5.js-web-editor#496](https://github.com/processing/p5.js-web-editor/issues/496), [p5.js-web-editor#645](https://github.com/processing/p5.js-web-editor/issues/645)
 * Expected Outcomes: Improved asset uploading workflow
 * Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
+* Possible Mentors: Rachel Lim
 * Difficulty: intermediate
 
 ## + Library Management
 One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
 * Expected Outcomes: A UI for managing library dependencies
 * Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
+* Possible Mentors: Rachel Lim
 * Difficulty: advanced
 * Tasks
     * What does it look like in the sidebar? Are p5 files under "Sketch Files" or in a "Resources" section?
@@ -75,40 +75,12 @@ Use p5.js Web Editor offline.
 * Uses localstorage via localforeage.
 * Explore Chrome Extension or Mozilla Add-ons
 
-## + Electron Mode
-A downloadable version of the Web Editor that works with a local file system.
-* Does this allow for physical computing/serial port interaction?
-
-## Custom Instances
-* Similar to hosting your own instance of Discourse or Mastodon. 
-* There currently exists a small guide to deploying to Heroku.
-* Making this process easier - there's currently a one button to deploy with Heroku.
-* Improving this documentation.
-* Improving the deployment workflow.
-* Could there even be a front-end only version? It would have to be with reduced functionality, you can't send emails. Can you authenticate? Can you store sessions in Firebase? What does this look like?!
-
-## Asset Library
-* Share assets among a user's sketches
-* Interface for choosing an asset from a group of defaults
-* Recording your own sounds?
-
-## API
-* This is in progress, documented in a [milestone](https://github.com/processing/p5.js-web-editor/milestone/7).
-
-## Collections
-* This is in progress, documented in a [milestone](https://github.com/processing/p5.js-web-editor/milestone/7).
-
 ## Autocomplete
 * How to make this work in Codemirror? See [Jen Kagan's previous work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor).
 * This should be a preference item that users can turn off if they choose. 
 
 ## Integrated Reference
 * Reference that doesn't require going to the p5.js website. This could be autocomplete, or it could be within the editor in a different way. 
-
-## Export to Application
-* Export as an electron app or web view. Useful for
-  * An installation
-  * Running a sketch locally without needed to start a web server
 
 ## Code Refactoring Ideas
 * Break apart large components

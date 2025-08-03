@@ -34,8 +34,9 @@ The issues listed below are meant to be a reference point for pinpointing the is
 
 ### Hover in the Menubar
 
-<img width="309" height="143" alt="Screenshot 2025-08-03 at 1 30 00 PM" src="https://github.com/user-attachments/assets/6e9e18b2-1ecd-4b6f-8f8a-69e9f56e58f0" />
 <img width="355" height="61" alt="Screenshot 2025-08-03 at 1 32 16 PM" src="https://github.com/user-attachments/assets/08034d52-dc99-432c-ac0d-18fc8e156c61" />
+
+<img width="309" height="143" alt="Screenshot 2025-08-03 at 1 30 00 PM" src="https://github.com/user-attachments/assets/6e9e18b2-1ecd-4b6f-8f8a-69e9f56e58f0" />
 
 - Type: Platform Change
 - What type of change could you add to help make the padding appear consistent for the menu items on hover? 

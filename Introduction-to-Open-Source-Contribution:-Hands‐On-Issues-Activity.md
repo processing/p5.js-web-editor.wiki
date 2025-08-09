@@ -18,19 +18,8 @@ The issues listed below are meant to be a reference point for pinpointing the is
 - Fix the typo in the [Contributor Documentation README title](https://github.com/processing/p5.js-web-editor/tree/develop/contributor_docs#contributor-documentatation)!
 
 ### Adding "Mode" to the text in the Share Modal 
-<img width="512" alt="Screenshot 2025-05-31 at 9 50 36 PM" src="https://github.com/user-attachments/assets/d044e8b7-b39d-4c02-97bf-f69d02a24772" />
-
-- _**Type: Platform Change**_
-- Why would this change be helpful? 
-- Are there any other changes or additional improvements that might be useful to include in the Share modal? 
-
-### Color of the "Down" Arrow in the Console
-
-<img width="678" height="156" alt="Screenshot 2025-08-03 at 1 24 49 PM" src="https://github.com/user-attachments/assets/06247284-9ca2-46c5-acc2-54c94cb12ae3" />
-
-- _**Type: Platform Change**_
-- Currently, in the p5.js Editor Console, when a user hovers on the "Clear" button and "Down Arrow" icon on the upper-right hand corner, only the "Clear" button becomes pink on hover. What CSS change could be added to help indicate that the "Down Arrow" icon is an interactive element? 
-- You can use the "Inspect" function in the Developer Tools to help narrow down which class/file you would need to update to insert your desired changes.  
+- Type: Accessibility
+- Continuation of These Issues: [Editor Contrast Issues](https://github.com/processing/p5.js-web-editor/issues/3579), [Feedback on Accessibility Guidelines](https://github.com/processing/p5.js-web-editor/issues/3574), [Link Accessibility Improvements](https://github.com/processing/p5.js-web-editor/issues/3550)
 
 ### Hover in the Menubar
 

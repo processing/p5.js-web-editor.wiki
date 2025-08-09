@@ -17,8 +17,8 @@ The issues listed below are meant to be a reference point for pinpointing the is
 - _**Type: Documentation and Translations**_
 - Fix the typo in the [Contributor Documentation README title](https://github.com/processing/p5.js-web-editor/tree/develop/contributor_docs#contributor-documentatation)!
 
-### Adding "Mode" to the text in the Share Modal 
-- Type: Accessibility
+### Accessibility Improvements 
+- Type: Documentation, CSS
 - Continuation of These Issues: [Editor Contrast Issues](https://github.com/processing/p5.js-web-editor/issues/3579), [Feedback on Accessibility Guidelines](https://github.com/processing/p5.js-web-editor/issues/3574), [Link Accessibility Improvements](https://github.com/processing/p5.js-web-editor/issues/3550)
 
 ### Hover in the Menubar

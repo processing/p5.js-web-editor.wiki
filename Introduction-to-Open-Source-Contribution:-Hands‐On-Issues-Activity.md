@@ -13,9 +13,9 @@ The issues listed below are meant to be a reference point for pinpointing the is
 
 - You can also provide translations for the Contributor Documentation as well, which currently belong in the [`/translations/contributor_docs` folder](https://github.com/processing/p5.js-web-editor/tree/develop/translations/contributor_docs). 
 
-### Typo in Contributor Documentation 
+### Add Table of Contents Header in Development Documentation 
 - _**Type: Documentation and Translations**_
-- Fix the typo in the [Contributor Documentation README title](https://github.com/processing/p5.js-web-editor/tree/develop/contributor_docs#contributor-documentatation)!
+- Add the Subtitle "Table of Contents" to the [Development Documentation](https://github.com/processing/p5.js-web-editor/blob/develop/contributor_docs/development.md)!
 
 ### Accessibility Improvements 
 - Type: Documentation, CSS

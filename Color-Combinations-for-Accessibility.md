@@ -42,6 +42,25 @@ Included on this page are photos for the light and dark/contrast p5 editor theme
 <img width="500" alt="dark/contrast theme middle gray UI Elements text combinations" src="https://github.com/user-attachments/assets/43d17f64-7f47-4392-be56-9bcb538fb794" />
 <img width="500" alt="dark/contrast theme console active arrow color(dark) UI Elements text combinations" src="https://github.com/user-attachments/assets/160c020d-5ef6-425d-b43d-c4c8fc37f0f5" />
 
+### Light theme reference images
+<img width="500" alt="light theme UI element palette" src="https://github.com/user-attachments/assets/ee46a612-02d7-4f3b-a9c1-f77a40983c0f" />
+
+<img width="500" alt="light theme darker UI Elements text combinations" src="https://github.com/user-attachments/assets/59ce0379-0eb1-4d70-b0e6-fe0f93a0e62e" />
+<img width="500" alt="light theme dark UI Elements text combinations" src="https://github.com/user-attachments/assets/0c6d3b6f-dac1-4c8f-90be-3211d5405cec" />
+<img width="500" alt="light theme medium dark UI Elements text combinations" src="https://github.com/user-attachments/assets/76d50229-053c-4e48-af4f-18151aacfe7f" />
+<img width="500" alt="light theme admonition text(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/cbb4721e-4fa1-4ed8-8e84-0ff93db76ec0" />
+<img width="500" alt="light theme hint keyword text color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/ca9a5b2d-8aba-4e77-afec-1d2e2d31a773" />
+<img width="500" alt="light theme middle dark UI Elements text combinations" src="https://github.com/user-attachments/assets/0068073c-fb53-46d9-a88a-6e122017b89a" />
+<img width="500" alt="light theme console active arrow color (light) UI Elements text combinations" src="https://github.com/user-attachments/assets/e292354b-35ea-4c4d-b52b-13721d1c25ec" />
+<img width="500" alt="light theme middle gray UI Elements text combinations" src="https://github.com/user-attachments/assets/5d7e51db-2ba8-47cc-b09a-ef62502ce81d" />
+<img width="500" alt="light theme hint fun active border bottom color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/67992dfb-2df1-41d5-a946-bfb158c817f1" />
+<img width="500" alt="light theme hint var active border bottom color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/8ec59039-123b-4561-b03a-1a4e4264a1de" />
+<img width="500" alt="light theme p5js active pink UI Elements text combinations" src="https://github.com/user-attachments/assets/c8169910-8bd3-4c6d-81e1-f00069780eca" />
+<img width="500" alt="light theme p5js pink UI Elements text combinations" src="https://github.com/user-attachments/assets/9615deb8-ed69-42fd-aa6c-919db044907f" />
+<img width="500" alt="light theme middle gray UI Elements text combinations" src="https://github.com/user-attachments/assets/53aee0e4-6110-439e-921b-cf15d04f6da7" />
+<img width="500" alt="light theme dodgerblue UI Elements text combinations" src="https://github.com/user-attachments/assets/41e5ffe4-ecd8-43f7-9442-562e8e286956" />
+
+
 ### Dark/contrast theme text based reference
 
 The first subsection includes colors that can be used against the background itself either for UI or large text. The sections after are individual UI component colors with a list below of which text colors can be used on top.
@@ -260,29 +279,6 @@ The first subsection includes colors that can be used against the background its
 * darker (#1C1C1C) [28, 28, 28] contrast: 3.6:1
 * hint-arrow-background-active-color-(contrast) (#F5DC23) [245, 220, 35] contrast: 3.4:1
 * medium-light (#D9D9D9) [217, 217, 217] contrast: 3.3:1
-
-
-### Li
-<img width="500" alt="light theme UI element palette" src="https://github.com/user-attachments/assets/ee46a612-02d7-4f3b-a9c1-f77a40983c0f" />
-ght theme reference images
-
-
-<img width="500" alt="light theme darker UI Elements text combinations" src="https://github.com/user-attachments/assets/59ce0379-0eb1-4d70-b0e6-fe0f93a0e62e" />
-<img width="500" alt="light theme dark UI Elements text combinations" src="https://github.com/user-attachments/assets/0c6d3b6f-dac1-4c8f-90be-3211d5405cec" />
-<img width="500" alt="light theme medium dark UI Elements text combinations" src="https://github.com/user-attachments/assets/76d50229-053c-4e48-af4f-18151aacfe7f" />
-<img width="500" alt="light theme admonition text(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/cbb4721e-4fa1-4ed8-8e84-0ff93db76ec0" />
-<img width="500" alt="light theme hint keyword text color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/ca9a5b2d-8aba-4e77-afec-1d2e2d31a773" />
-<img width="500" alt="light theme middle dark UI Elements text combinations" src="https://github.com/user-attachments/assets/0068073c-fb53-46d9-a88a-6e122017b89a" />
-<img width="500" alt="light theme console active arrow color (light) UI Elements text combinations" src="https://github.com/user-attachments/assets/e292354b-35ea-4c4d-b52b-13721d1c25ec" />
-<img width="500" alt="light theme middle gray UI Elements text combinations" src="https://github.com/user-attachments/assets/5d7e51db-2ba8-47cc-b09a-ef62502ce81d" />
-<img width="500" alt="light theme hint fun active border bottom color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/67992dfb-2df1-41d5-a946-bfb158c817f1" />
-<img width="500" alt="light theme hint var active border bottom color(light) UI Elements text combinations" src="https://github.com/user-attachments/assets/8ec59039-123b-4561-b03a-1a4e4264a1de" />
-<img width="500" alt="light theme p5js active pink UI Elements text combinations" src="https://github.com/user-attachments/assets/c8169910-8bd3-4c6d-81e1-f00069780eca" />
-<img width="500" alt="light theme p5js pink UI Elements text combinations" src="https://github.com/user-attachments/assets/9615deb8-ed69-42fd-aa6c-919db044907f" />
-<img width="500" alt="light theme middle gray UI Elements text combinations" src="https://github.com/user-attachments/assets/53aee0e4-6110-439e-921b-cf15d04f6da7" />
-<img width="500" alt="light theme dodgerblue UI Elements text combinations" src="https://github.com/user-attachments/assets/41e5ffe4-ecd8-43f7-9442-562e8e286956" />
-
-
 
 ### Light theme text based reference
 
